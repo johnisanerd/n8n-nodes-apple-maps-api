@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- badge -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0EA5E9"/>
+  <!-- folded map -->
+  <path d="M14 20 L26 16 L38 20 L50 16 V46 L38 50 L26 46 L14 50 Z" fill="#E0F2FE"/>
+  <path d="M26 16 V46 M38 20 V50" stroke="#0EA5E9" stroke-width="2"/>
+  <!-- pin -->
+  <path d="M32 24 C28.5 24 26 26.6 26 30 C26 35 32 40 32 40 C32 40 38 35 38 30 C38 26.6 35.5 24 32 24 Z" fill="#DC2626"/>
+  <circle cx="32" cy="30" r="2.4" fill="#FFFFFF"/>
+</svg>
